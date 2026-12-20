@@ -1,0 +1,70 @@
+
+/* Service polish: one continuous trip workspace. */
+.trip-tabs{display:flex;flex-shrink:0;border-bottom:1px solid #e2e6ed;padding:0 16px;gap:6px;background:#fff;z-index:3}
+.trip-tabs button{flex:1;position:relative;min-height:46px;padding:12px 3px;background:none;border:0;color:#626b7c;font-size:12px;font-weight:600}
+.trip-tabs button[aria-selected="true"]{color:#1668e3;border-bottom:3px solid #1668e3}
+.bottom-nav button{min-width:86px;font-size:11px}
+.page-home .home-plan{margin:3px 0 20px}.page-home .welcome h1{margin-bottom:18px}.category-carousel{margin-bottom:16px}
+.setup-progress{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 18px;font-size:10px;color:#757d8e}
+.setup-progress span{padding:5px 0}.setup-progress .step-on{color:#1668e3;font-weight:700;border-bottom:2px solid #1668e3}
+.setup-note{display:flex;align-items:flex-start;gap:10px;padding:14px 0;border-top:1px solid #e4e7ef;color:#636e82}
+.setup-note>svg{color:#1668e3;flex-shrink:0;margin-top:4px}.setup-note p{font-size:13px!important;margin:0!important;line-height:1.6}
+.expedia-app small{font-size:11px}.expedia-app .row small,.sheet-body .row small{font-size:11px;color:#656f82}
+.expedia-app .fineprint,.sheet-body .fineprint{font-size:11px;color:#626c7f}
+.expedia-app .field-hint,.sheet-body .field-hint{font-size:12px;color:#626e82}
+.booking-badge{display:inline-flex!important;align-items:center;gap:5px;max-width:100%;border-radius:6px;padding:5px 7px;font-size:10px!important;line-height:1.25;font-weight:600;letter-spacing:0;white-space:normal}
+.booking-badge svg{flex-shrink:0}.badge-suggested{color:#697387;background:#f0f2f6}.badge-selected{color:#725716;background:#fff4c9}.badge-confirmed{color:#236c42;background:#e8f5ec}.badge-free{color:#52667a;background:#eef3f8}
+.page-trip{padding-top:16px}
+.trip-cover{position:relative;height:155px;overflow:hidden;border-radius:15px;background:#192947;margin-bottom:17px}
+.trip-cover>img{width:100%;height:100%;object-fit:cover;opacity:.68}
+.trip-cover>div{position:absolute;left:16px;bottom:15px;color:#fff}.trip-cover h1{font-size:28px;letter-spacing:-.8px;margin:7px 0 5px}.trip-cover .eyebrow{font-size:8px;letter-spacing:1.3px}.trip-cover p{font-size:11px;color:#fff;margin:0}
+.trip-cover>.booking-badge{position:absolute;right:12px;top:12px;background:#fffdf1;color:#344364;box-shadow:0 1px 3px #0001}
+.next-action{padding:19px 17px;border-radius:15px;background:#eef4ff;margin:16px 0}
+.next-action.needs-action{background:#fff4cc}
+.next-kicker{display:flex;gap:7px;align-items:center;color:#35649b;font-size:9px;font-weight:700;letter-spacing:1.15px;margin-bottom:12px}
+.next-action h2{font-size:22px;line-height:1.18;letter-spacing:-.6px}.next-action p{font-size:12px;line-height:1.6;color:#596a84;margin:10px 0 15px}
+.next-action .primary{min-height:44px}.next-action>.centered{font-size:11px;text-align:center}
+.trip-summary{display:grid;grid-template-columns:1fr 1fr;border:1px solid #e1e6ef;border-radius:12px;overflow:hidden;margin:17px 0}
+.trip-summary button{display:block;border:0;background:#fff;text-align:left;padding:15px 13px}.trip-summary button+button{border-left:1px solid #e1e6ef}
+.trip-summary button>span{display:block;font-size:11px;color:#65718a}.trip-summary strong{display:block;font-size:18px;letter-spacing:-.45px;margin:5px 0 3px}.trip-summary small{color:#69758a;font-size:10px}
+.task-list{border-top:1px solid #e2e6ef;border-bottom:1px solid #e2e6ef;margin:10px 0 18px}
+.task-list .row{padding:14px 0;min-height:64px}.task-list .row strong{font-size:13px}
+.trip-help{display:flex;align-items:center;gap:12px;width:100%;border:1px solid #cddcf4;border-radius:12px;background:#f8fbff;padding:15px 12px;text-align:left;margin:21px 0 5px;color:#1668e3!important}
+.trip-help>span{flex:1}.trip-help strong{display:block;font-size:13px}.trip-help small{color:#62738c;font-size:10px;margin-top:3px}
+.demo-scenarios{border-top:1px solid #e1e6ef;padding-top:5px;margin-top:18px}.demo-scenarios .secondary{display:flex;align-items:center;justify-content:center;gap:8px;font-size:12px}.demo-scenarios .scenario-button{margin-top:12px}
+.change-receipt{display:flex;align-items:center;gap:10px;border:1px solid #cde4d5;background:#f1faf4;padding:12px;border-radius:10px;margin:0 0 15px}
+.change-receipt>div{flex:1}.change-receipt strong{font-size:12px;display:block}.change-receipt small{font-size:10px;color:#60796a;margin-top:4px}.change-receipt button{padding:8px 4px;min-height:38px}
+.itinerary-tools{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 13px}.itinerary-tools>.text-button{font-size:11px;padding:8px 0;min-height:38px}
+.map-scope{display:flex;padding:3px;border:1px solid #dce3ed;border-radius:9px}.map-scope button{border:0;background:none;font-size:10px;padding:7px 8px;border-radius:6px}.map-scope button[aria-pressed="true"]{background:#edf3ff;color:#1668e3;font-weight:600}
+.page-itinerary .trip-map{height:155px}.page-itinerary .time{font-size:10px;color:#637086}.day-chip{min-width:61px;min-height:52px}.day-chip small{font-size:10px}
+.trip-item-card{border:1px solid #e0e6ef;border-radius:12px;padding:12px;background:#fff;margin:9px 0}
+.trip-item-top{display:flex;gap:9px;align-items:flex-start}.trip-item-top>div:nth-child(2){flex:1;min-width:0}.trip-item-top h3{font-size:15px;line-height:1.3;letter-spacing:-.25px;margin:4px 0 3px}.trip-item-top p{font-size:11px;color:#69788d;margin:0}.trip-item-top .timeline-symbol{width:31px;height:31px;margin-top:3px}
+.edit-target{width:44px;height:44px;margin:-4px -7px 0 0;color:#627a9b!important}
+.trip-item-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0 10px}.trip-item-meta>span:last-child{font-size:10px;color:#5a687c;text-align:right}
+.trip-item-action{border-top:1px solid #edf0f5;padding-top:9px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.trip-item-action small{font-size:9px;color:#6b7587;max-width:52%}.trip-item-action button{font-size:11px;min-height:35px;text-align:right}
+.context-suggestion{border-left:3px solid #e9c759;background:#fffaf0;padding:15px;margin:18px 0;border-radius:0 10px 10px 0}
+.context-suggestion>div{display:flex;gap:9px;align-items:center}.context-suggestion strong{font-size:13px}.context-suggestion p{font-size:12px;color:#736b56;line-height:1.6;margin:9px 0}
+.attention-box{display:flex;gap:9px;align-items:flex-start;background:#fff2df;border:1px solid #f0d2a0;padding:12px;border-radius:9px;margin:13px 0;color:#855112}
+.attention-box>svg{flex-shrink:0;margin-top:3px}.attention-box p{font-size:12px;line-height:1.55;margin:0}
+.cost-status-line{display:flex;align-items:center;gap:8px;margin:10px 0 15px}.cost-status-line>span:last-child{font-size:10px;line-height:1.4;color:#65748a}
+.inclusion-summary{padding:16px 0;border-top:1px solid #e2e7ee;border-bottom:1px solid #e2e7ee;margin:20px 0}
+.inclusion-summary h3{font-size:14px;margin:0 0 12px}.inclusion-summary p{display:flex;gap:7px;align-items:flex-start;font-size:12px;line-height:1.6;color:#5a687f;margin:9px 0}
+.inclusion-summary p>svg{flex-shrink:0;margin-top:3px}.inclusion-summary .text-button{font-size:11px;text-align:left;line-height:1.6}
+.page-bookings .section-title{margin-top:5px}.page-bookings .section-title h2{font-size:23px}.page-bookings>.muted{font-size:12px;line-height:1.6}
+.reservation-stack{display:grid;gap:13px;margin-top:20px}.reservation-card{border:1px solid #e1e6ef;border-radius:12px;padding:16px 14px}.reservation-card h3{font-size:15px}.reservation-card .split>strong{font-size:14px}.reservation-card>.booking-badge{margin-top:12px}.reservation-card>p{font-size:12px;color:#62718a;margin:12px 0 8px}.reservation-card>small{font-size:10px;color:#738097}.reservation-card>.text-button{display:flex;margin-top:13px;min-height:32px}
+.my-trip-card{margin-top:22px}.my-trip-card .booking-badge{margin-bottom:10px}.my-trip-card .destination-body strong{margin-top:3px}
+.sheet-close{position:absolute;right:12px;top:22px;border:0;background:#f0f2f6;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;color:#53617a;z-index:2}
+.sheet-body .change-impact{background:#f0f5ff;border:1px solid #dce7fa;border-radius:12px;padding:14px;margin:20px 0 13px}
+.change-impact .split{font-size:12px}.change-impact .split>strong{color:#165ec3;font-size:13px}.price-transition{display:flex;align-items:center;gap:12px;margin:10px 0 4px}.price-transition>span{color:#6d7a90;font-size:15px}.price-transition>strong{font-size:23px;letter-spacing:-.6px}.change-impact>small{font-size:10px;color:#63748e}
+.preparation-task{display:flex;gap:12px;align-items:flex-start;text-align:left;background:#fff;border:1px solid #e0e5ef;padding:15px 12px;border-radius:11px;margin:12px 0;width:100%}.preparation-task>span:last-child{flex:1}.preparation-task strong{font-size:13px;line-height:1.5}.preparation-task small{font-size:11px;color:#67758d;margin-top:6px}
+.change-comparison{display:flex;align-items:center;gap:9px;background:#f4f7fc;border-radius:12px;padding:14px 11px;margin:17px 0}.change-comparison>div{flex:1;min-width:0}.change-comparison span{font-size:10px;color:#687892;display:block}.change-comparison strong{font-size:14px;display:block;margin:6px 0}.change-comparison small{font-size:10px;color:#66758c}
+.support-context{border-left:3px solid #1668e3;padding:9px 12px;background:#f2f6fd;border-radius:0 8px 8px 0;margin:12px 0 16px}.support-context strong{font-size:14px}.support-context small{font-size:11px;margin-top:4px;color:#64748d}
+.ticket-reference{border:1px dashed #a8bedf;border-radius:12px;padding:22px 16px;background:#f7faff;margin:20px 0}.ticket-reference>span{display:block;font-size:11px;color:#687d9c}.ticket-reference>strong{display:block;font-size:21px;letter-spacing:1px;margin:10px 0}.ticket-reference small{font-size:11px;color:#667993}
+.expedia-app .app-toast{bottom:103px}.sheet-body .chips .chip,.sheet-body .segmented button{min-height:40px}
+@media(max-width:380px){.trip-summary strong{font-size:16px}.booking-badge{font-size:9px!important}}
+
+
+.page-trip .trip-cover{height:125px}.page-trip .trip-cover h1{font-size:26px}.page-trip .next-action{padding:17px}.page-trip .next-action h2{font-size:21px}
+
+.sheet-body{padding-bottom:calc(var(--device-safe-area-bottom, 34px) + 24px)}

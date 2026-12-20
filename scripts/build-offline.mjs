@@ -1,0 +1,17 @@
+import { readFileSync, writeFileSync, readdirSync, statSync, mkdirSync } from 'node:fs';
+import { resolve, relative, extname } from 'node:path';
+const root=resolve(import.meta.dirname,'..');
+const dist=resolve(root,'dist/client');
+const walk=d=>readdirSync(d).flatMap(n=>{const p=resolve(d,n);return statSync(p).isDirectory()?walk(p):[p]});
+const mime={'.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.svg':'image/svg+xml','.webp':'image/webp','.woff':'font/woff','.woff2':'font/woff2'};
+const resources=walk(resolve(dist,'assets')).filter(p=>mime[extname(p)]).map(p=>({url:'/assets/'+relative(resolve(dist,'assets'),p).replaceAll('\\','/'),uri:'data:'+mime[extname(p)]+';base64,'+readFileSync(p).toString('base64')}));
+const inline=s=>resources.reduce((text,r)=>text.replaceAll(r.url,r.uri),s);
+const html=readFileSync(resolve(dist,'index.html'),'utf8');
+const js=html.match(/<script[^>]+src="([^"]+)"[^>]*><\/script>/)[1];
+const css=html.match(/<link[^>]+href="([^"]+\.css)"[^>]*>/)[1];
+const code=inline(readFileSync(resolve(dist,'.'+js),'utf8')).replaceAll('</script','<\\/script');
+const styles=inline(readFileSync(resolve(dist,'.'+css),'utf8'));
+const output=html.replace(/<script[^>]+src="[^"]+"[^>]*><\/script>/,()=>'<script type="module">'+code+'</script>').replace(/<link[^>]+href="[^"]+\.css"[^>]*>/,()=>'<style>'+styles+'</style>');
+mkdirSync(resolve(root,'demo'),{recursive:true});
+writeFileSync(resolve(root,'demo/Expedia-Demo.html'),output);
+console.log('Created demo/Expedia-Demo.html — standalone, all assets embedded.');
