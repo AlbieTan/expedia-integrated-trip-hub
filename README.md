@@ -4,7 +4,7 @@ A student consulting case study and interactive prototype exploring how Expedia 
 
 [Explore the demo](https://et5132-expedia-trip-demo.vercel.app) · [View the full presentation](docs/ET5132-Expedia-Case-Study.pdf) · [Read the demo walkthrough](docs/DEMO_GUIDE.md)
 
-Developed for NTU's ET5132 module. This is an independent academic project, not commissioned, endorsed or operated by Expedia Group.
+Developed over two days for NTU's ET5132 module, with most of the time focused on the consulting analysis and proposal. The interactive prototype helped communicate the proposed experience. This is an independent academic project, not commissioned, endorsed or operated by Expedia Group.
 
 ## My contribution
 
@@ -14,13 +14,11 @@ This was a group assignment. The presentation and financial projections are grou
 
 ## Product decisions and learnings
 
-**Connecting the consequences of a change.** I designed the prototype to show how moving one activity affects transport, meal timing and estimated spending. The aim was to help travellers review the consequences together before approving a change.
+**Keeping the consulting proposal central.** Our main focus was understanding the business problem, developing a recommendation and evaluating its commercial and financial implications. Within the two-day project, the prototype served as a supporting demonstration of the proposal.
 
-**Keeping spending clear.** Paid bookings, estimated expenses and optional requests appear separately. This avoids presenting a proposed service or estimated cost as something already confirmed.
+**Showing how the concept could work.** The demo illustrates connected itinerary changes, separate spending states and a simulated service-recovery journey. These examples make the proposed trip coordination and support experience easier to explain alongside the group's presentation.
 
-**Giving service recovery a clear owner.** The hotel-refusal scenario introduces a simulated case owner and visible resolution progress. This explores how the platform could take responsibility for coordinating support when a confirmed booking goes wrong.
-
-**Making the business proposal tangible.** Building the prototype meant working through details that a presentation alone could leave open: what requires approval, what is confirmed and what happens when a request cannot be fulfilled. These decisions helped make the proposed experience more concrete.
+**Making the proposal easier to communicate.** My takeaway was the value of using an interactive example to explain a business idea. The prototype gave us a concrete way to show the proposed experience within a short consulting project; it was not developed through an extended design or user-testing process.
 
 ## Prototype snapshots
 
