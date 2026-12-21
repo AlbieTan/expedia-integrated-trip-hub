@@ -1,31 +1,16 @@
 # Expedia Integrated Trip Hub
 
-A student consulting case study and interactive product prototype exploring how Expedia could connect trip planning with service recovery.
+A student consulting case study and interactive prototype exploring how Expedia could make it easier to coordinate a trip and recover when plans go wrong. The concept brings itinerary changes, spending decisions and support into one connected experience.
 
 [Explore the demo](https://et5132-expedia-trip-demo.vercel.app) · [View the full presentation](docs/ET5132-Expedia-Case-Study.pdf) · [Read the demo walkthrough](docs/DEMO_GUIDE.md)
 
-Independent academic project for NTU's ET5132 course. This project is not commissioned, endorsed or operated by Expedia Group.
+Developed for NTU's ET5132 module. This is an independent academic project, not commissioned, endorsed or operated by Expedia Group.
 
 ## My contribution
 
-I led the problem framing, product concept and solution/recommendation design, translating the group's research into an integrated trip-planning and service-recovery experience. I designed the user journeys and presentation of the proposed solution, and developed the interactive prototype with AI-assisted implementation. I also contributed to the wider business analysis and financial evaluation.
+I led the problem framing, product concept and proposed solution design, turning the group's research into user journeys and an interactive prototype developed with AI assistance. I also designed how the solution was presented and contributed to the wider business analysis and financial evaluation.
 
-This work formed part of a group assignment. The presentation and financial projections are group deliverables; the contribution statement describes my primary role rather than claiming sole authorship of the entire project.
-
-## The business problem
-
-The case examines how Expedia could give travellers a stronger reason to book and return when similar travel products are available elsewhere. Our analysis focuses on the effort of coordinating separate trip components and resolving disruptions across providers.
-
-The proposed business case links more relevant additional bookings and repeat use to the costs of providing coordination and support. These are hypotheses to test, rather than measured improvements from a live product.
-
-## The proposed experience
-
-- **One trip workspace:** Keep itinerary, bookings and costs together, with optional connected services.
-- **Review connected changes:** Show how moving an activity affects transport, meal timing and estimated spending before the traveller approves.
-- **Clear spending status:** Distinguish paid bookings, estimated expenses and pending optional service requests.
-- **Coordinated recovery:** Demonstrate urgent issue routing, a simulated human case owner and visible resolution progress after a hotel refuses a confirmed booking.
-
-Existing Expedia planning features overlap with this concept. The proposed emphasis is on dependencies between trip components and ownership of the consequences when something changes.
+This was a group assignment. The presentation and financial projections are group deliverables; this section describes my primary contribution to the shared work.
 
 ## Prototype snapshots
 
@@ -42,6 +27,19 @@ Existing Expedia planning features overlap with this concept. The proposed empha
   </tr>
 </table>
 
+## The business problem
+
+Travellers often coordinate bookings, activities and transport separately, and disruptions can leave them navigating support across providers. Our case explores whether a more connected experience could give travellers a stronger reason to book and return to Expedia.
+
+## The proposed experience
+
+- **One trip workspace:** Keep itinerary, bookings and costs together, with optional connected services.
+- **Review connected changes:** Show how moving an activity affects transport, meal timing and estimated spending before the traveller approves.
+- **Clear spending status:** Distinguish paid bookings, estimated expenses and pending optional service requests.
+- **Coordinated recovery:** Demonstrate urgent issue routing, a simulated human case owner and visible resolution progress after a hotel refuses a confirmed booking.
+
+Existing Expedia planning features overlap with this concept. The proposed emphasis is on dependencies between trip components and ownership of the consequences when something changes.
+
 ## Try the demo
 
 1. Choose **Plan my whole trip** and build the sample Tokyo itinerary.
@@ -50,15 +48,29 @@ Existing Expedia planning features overlap with this concept. The proposed empha
 4. Complete the fictional checkout, then try the hotel-refusal support scenario.
 5. Compare the replacement-stay and eligible-refund recovery paths. Reload to reset the demo.
 
+<details>
+<summary>Recovery policy assumptions used in the demo</summary>
+
 The proposed recovery policy uses a US$150 agent goodwill limit and a 12-hour decision deadline for an eligible, verified prepaid-hotel claim. Goodwill is separate from a refund. These are proposed pilot assumptions, not Expedia policies or service promises.
+
+</details>
 
 ## Commercial and financial reasoning
 
-The full presentation connects the product proposal to additional service bookings, a proposed convenience fee, adoption assumptions, implementation costs and ongoing service costs. The group model includes cash-flow and investment-return projections.
+The business case explores whether better trip coordination and service recovery could encourage additional bookings and repeat use. The group evaluated a proposed convenience fee alongside implementation and ongoing service costs, with cash-flow and investment-return projections in the [full presentation](docs/ET5132-Expedia-Case-Study.pdf).
+
+These are illustrative scenarios, not validated demand or realised results. A pilot would need to test adoption, willingness to pay and the cost of delivering support.
+
+<details>
+<summary>Financial assumptions and scope</summary>
 
 All financial outputs are illustrative scenario estimates. They are not realised returns, Expedia guidance, or evidence of validated customer demand. The assumptions include 25% adoption among the modelled US Expedia customer population by 2031 and a proposed 5% fee capped at US$30. The presented scenario assumes the fee reaches that cap on each Hub trip. Fee acceptance, adoption and support costs would need validation through a pilot.
 
 The demo's Tokyo itinerary illustrates the interaction design. The financial scenario models a proposed US rollout; the demo is not a working US travel service.
+
+See the [evidence notes](docs/EVIDENCE_NOTES.md) for metric definitions and limitations in the supplied presentation.
+
+</details>
 
 ## Scope and limitations
 
@@ -77,7 +89,6 @@ The prototype uses React, TypeScript and Vite, with a mobile-device preview base
 AI tools assisted with implementation, visual assets and presentation preparation. Product framing, feature selection and project decisions were directed and reviewed as part of the student work. Expedia branding remains the property of its respective owner. Other research and image sources are credited in the presentation and existing demo documentation.
 
 The full 47-slide group presentation is included as supplied, with teammate names replaced by placeholders. It includes the business analysis, problem identification, proposed solution, implementation plan, financial projections and references. Read the [evidence notes](docs/EVIDENCE_NOTES.md) for metric-scope clarifications and limitations in the original deck. Proposed partner integrations and commercial terms are concepts, not executed agreements.
-
 
 ## Run locally
 
