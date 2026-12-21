@@ -6,6 +6,8 @@ A student consulting case study and interactive prototype exploring how Expedia 
 
 Developed over two days for NTU's ET5132 module, with most of the time focused on the consulting analysis and proposal. The interactive prototype helped communicate the proposed experience. This is an independent academic project, not commissioned, endorsed or operated by Expedia Group.
 
+**Status:** Completed academic consulting project for NTU's ET5132 module.
+
 ## My contribution
 
 I led the problem framing, product concept and proposed solution design, turning the group's research into user journeys and an interactive prototype developed with AI assistance. I also designed how the solution was presented and contributed to the wider business analysis and financial evaluation.
