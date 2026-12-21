@@ -12,6 +12,16 @@ I led the problem framing, product concept and proposed solution design, turning
 
 This was a group assignment. The presentation and financial projections are group deliverables; this section describes my primary contribution to the shared work.
 
+## Product decisions and learnings
+
+**Connecting the consequences of a change.** I designed the prototype to show how moving one activity affects transport, meal timing and estimated spending. The aim was to help travellers review the consequences together before approving a change.
+
+**Keeping spending clear.** Paid bookings, estimated expenses and optional requests appear separately. This avoids presenting a proposed service or estimated cost as something already confirmed.
+
+**Giving service recovery a clear owner.** The hotel-refusal scenario introduces a simulated case owner and visible resolution progress. This explores how the platform could take responsibility for coordinating support when a confirmed booking goes wrong.
+
+**Making the business proposal tangible.** Building the prototype meant working through details that a presentation alone could leave open: what requires approval, what is confirmed and what happens when a request cannot be fulfilled. These decisions helped make the proposed experience more concrete.
+
 ## Prototype snapshots
 
 <table>
